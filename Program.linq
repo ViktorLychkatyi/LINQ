@@ -38,7 +38,7 @@
 
 //--- TASKS ---
 
-// Where
+// -- Where
 
 //public class Product
 //{
@@ -113,49 +113,49 @@
 //	}
 //}
 
-// Select
+// -- Select
 
-public class Product
-{
-    public string Name { get; set; }
-    public decimal Price { get; set; }
-}
+//public class Product
+//{
+//    public string Name { get; set; }
+//    public decimal Price { get; set; }
+//}
 
-class Program 
-{
-	static void Main()
-	{
-		//var nums = new List<int> {1, 2, 3};
-		//var result = nums.Select(x => x * 2);
-		//Console.WriteLine(result);
+//class Program 
+//{
+//	static void Main()
+//	{
+//		//var nums = new List<int> {1, 2, 3};
+//		//var result = nums.Select(x => x * 2);
+//		//Console.WriteLine(result);
 		
-		//task 1
-		//var nums = new List<int> { 1, 2, 3, 4, 5 };
-		//var result = nums.Select(x => x * 10);
-		//Console.WriteLine(result);
+//		//task 1
+//		//var nums = new List<int> { 1, 2, 3, 4, 5 };
+//		//var result = nums.Select(x => x * 10);
+//		//Console.WriteLine(result);
 		
-		//task 2
-		//var names = new List<string> { "Ivan", "Anna", "Petro" };
-		//var result = names.Select(n => n.ToUpper());
-		//Console.WriteLine(result);
+//		//task 2
+//		//var names = new List<string> { "Ivan", "Anna", "Petro" };
+//		//var result = names.Select(n => n.ToUpper());
+//		//Console.WriteLine(result);
 		
-		//task 3
-		//var products = new List<Product>
-		//{
-		//    new Product { Name = "Mouse", Price = 20 },
-		//    new Product { Name = "Keyboard", Price = 50 },
-		//    new Product { Name = "Monitor", Price = 300 },
-		//    new Product { Name = "USB Cable", Price = 10 }
-		//};
+//		//task 3
+//		//var products = new List<Product>
+//		//{
+//		//    new Product { Name = "Mouse", Price = 20 },
+//		//    new Product { Name = "Keyboard", Price = 50 },
+//		//    new Product { Name = "Monitor", Price = 300 },
+//		//    new Product { Name = "USB Cable", Price = 10 }
+//		//};
 		
-		//foreach (var p in products.Select(p => $"{p.Name} - {p.Price}"))
-		//{
-		//	Console.WriteLine(p);
-		//}
-	}
-}
+//		//foreach (var p in products.Select(p => $"{p.Name} - {p.Price}"))
+//		//{
+//		//	Console.WriteLine(p);
+//		//}
+//	}
+//}
 
-// Select + Where
+// -- Select + Where
 
 //class Program 
 //{
@@ -171,18 +171,18 @@ class Program
 //		//	Console.WriteLine(n);
 		
 //		//task 1
-//		//var nums = new List<int> { 3, 10, 15, 20, 25, 30 };
+//		var nums = new List<int> { 3, 10, 15, 20, 25, 30 };
 		
-//		//var result = nums
-//		//	.Where(x => x >= 15)
-//		//	.Select(x => x * 2);
+//		var result = nums
+//			.Where(x => x >= 15)
+//			.Select(x => x * 2);
 			
-//		//foreach (var n in result)
-//		//	Console.WriteLine(n);
+//		foreach (var n in result)
+//			Console.WriteLine(n);
 //	}
 //}
 
-// OrderBy
+// -- OrderBy
 
 //class Program
 //{
@@ -226,5 +226,302 @@ class Program
 					
 //		//foreach (var p in result)
 //		//	Console.WriteLine(p);
+//	}
+//}
+
+// -- OrderByDescending + ThenBy
+
+//public class Product
+//{
+//    public string Name { get; set; }
+//    public decimal Price { get; set; }
+//}
+
+//public class User
+//{
+//    public string Name { get; set; }
+//    public int Age { get; set; }
+//}
+
+//class Program
+//{
+//	static void Main()
+//	{
+//		//task 1
+//		//var products = new List<Product>
+//		//{
+//		//    new Product { Name = "Mouse", Price = 20 },
+//		//    new Product { Name = "Keyboard", Price = 50 },
+//		//    new Product { Name = "Monitor", Price = 300 },
+//		//    new Product { Name = "USB Cable", Price = 10 }
+//		//};
+		
+//		//var result = products
+//		//	.OrderByDescending(p => p.Price)	
+//		//	.Select(p => $"{p.Name} - {p.Price}");
+		
+//		//foreach (var p in result)
+//		//	Console.WriteLine(p);
+			
+//		//task 2
+//		//var users = new List<User>
+//		//{
+//		//    new User { Name = "Ivan", Age = 25 },
+//		//    new User { Name = "Anna", Age = 20 },
+//		//    new User { Name = "Petro", Age = 25 },
+//		//    new User { Name = "Max", Age = 20 },
+//		//	new User { Name = "Oleg", Age = 25 }
+//		//};
+		
+//		//var result = users
+//		//			.OrderBy(u => u.Age)
+//		//			.ThenBy(u => u.Name)
+//		//			.Select(u => $"{u.Name} - {u.Age}");
+					
+//		//foreach (var u in result)
+//		//	Console.WriteLine(u);
+//	}
+//}
+
+// -- First + FirstOrDefault
+
+//public class User
+//{
+//    public string Name { get; set; }
+//    public int Age { get; set; }
+//}
+
+//class Program
+//{
+//	static void Main()
+//	{
+//		//var nums = new List<int> {10, 20, 30, 40, 50};
+//		//var first = nums.First();
+//		//var first2 = nums.First(x => x > 10);
+//		////var first3 = nums.First(x => x > 100); // First. InvalidOperationException
+//		//var first4 = nums.FirstOrDefault(x => x > 100); // FirstOrDefault. вывод 0
+//		////Console.WriteLine(first4);
+		
+//		//var users = new List<User>
+//		//{
+//		//    new User { Name = "Ivan", Age = 25 },
+//		//    new User { Name = "Anna", Age = 20 },
+//		//    new User { Name = "Petro", Age = 25 },
+//		//    new User { Name = "Max", Age = 20 },
+//		//	new User { Name = "Oleg", Age = 25 }
+//		//};
+		
+//		//var user = users.FirstOrDefault(u => u.Name == "Max"); 
+//		//Console.WriteLine(user);
+		
+//		//task1
+//		//var nums = new List<int> { 5, 10, 15, 20, 25 };
+//		//var result = nums.FirstOrDefault(x => x > 12);
+//		//Console.WriteLine(result);
+		
+//		//task2
+//		//var nums = new List<int> { 5, 10, 15, 20, 25 };
+//		//var result = nums.FirstOrDefault(x => x > 100);
+//		//Console.WriteLine(result);
+		
+//		//task3
+//		//var users = new List<User>
+//		//{
+//		//    new User { Name = "Ivan", Age = 25 },
+//		//    new User { Name = "Anna", Age = 20 }
+//		//};
+
+//		//var result = users.FirstOrDefault(u => u.Name == "Anna");
+//		//Console.WriteLine($"{result.Name} - {result.Age}");
+//	}
+//}
+
+// -- Any
+
+//public class User
+//{
+//    public string Name { get; set; }
+//    public int Age { get; set; }
+//}
+
+//class Program
+//{
+//	static void Main()
+//	{
+//		//task1
+//		//var users = new List<User>
+//		//{
+//		//    new User { Name = "Ivan", Age = 25 },
+//		//    new User { Name = "Anna", Age = 20 },
+//		//    new User { Name = "Petro", Age = 30 }
+//		//};
+		
+//		//var exists = users.Any(u => u.Name == "Petro");
+//		//Console.WriteLine(exists);
+		
+//		//task2
+//		//var users = new List<User>
+//		//{
+//		//    new User { Name = "Ivan", Age = 25 },
+//		//    new User { Name = "Anna", Age = 20 },
+//		//    new User { Name = "Petro", Age = 30 }
+//		//};
+		
+//		//var exists = users.Any(u => u.Age > 40);
+//		//Console.WriteLine(exists);
+		
+//		//task3
+//		//var nums = new List<int> { 5, 10, 15, 20, 25 };
+		
+//		//var exists = nums.Any(n => n % 2 == 0);
+//		//Console.WriteLine(exists);
+//	}
+//}
+
+// -- All
+
+//public class User
+//{
+//    public string Name { get; set; }
+//    public int Age { get; set; }
+//}
+
+//class Program
+//{
+//	static void Main()
+//	{
+//		//task1
+//		//var nums = new List<int> { 2, 4, 6, 8, 10 };
+//		//var exists = nums.All(x => x % 2 == 0);
+//		//Console.WriteLine(exists);
+		
+//		//task2
+//		//var users = new List<User>
+//		//{
+//		//    new User { Name = "Ivan", Age = 25 },
+//		//    new User { Name = "Anna", Age = 20 },
+//		//    new User { Name = "Petro", Age = 30 }
+//		//};
+		
+//		//var exists = users.All(u => u.Age >= 18);
+//		//Console.WriteLine(exists);
+		
+//		//task3
+//		//var users = new List<User>
+//		//{
+//		//    new User { Name = "Ivan", Age = 25 },
+//		//    new User { Name = "Anna", Age = 17 },
+//		//    new User { Name = "Petro", Age = 30 }
+//		//};
+		
+//		//var exists = users.All(u => u.Age >= 18);
+//		//Console.WriteLine(exists);
+//	}
+//}
+
+// -- Count, Sum, Average, Min, Max
+
+//public class Product
+//{
+//    public string Name { get; set; }
+//    public decimal Price { get; set; }
+//}
+
+//class Program
+//{
+//	static void Main()
+//	{
+//		//task1
+//		//var nums = new List<int> { 5, 10, 15, 20, 25 };
+//		//var result = nums.Count();
+//		//Console.WriteLine(result);
+		
+//		//task2
+//		//var nums = new List<int> { 5, 10, 15, 20, 25 };
+//		//var result = nums.Count(x => x > 10);
+				
+//		//Console.WriteLine(result);
+		
+//		//task3
+//		//var products = new List<Product>
+//		//{
+//		//    new Product { Name = "Mouse", Price = 20 },
+//		//    new Product { Name = "Keyboard", Price = 50 },
+//		//    new Product { Name = "Monitor", Price = 300 },
+//		//    new Product { Name = "USB Cable", Price = 10 }
+//		//};
+		
+//		//var sum = products.Sum(u => u.Price);
+//		//Console.WriteLine(sum);
+		
+//		//var avg = products.Average(u => u.Price);
+//		//Console.WriteLine(avg);
+		
+//		//var min = products.Min(u => u.Price);
+//		//Console.WriteLine(min);
+		
+//		//var max = products.Max(u => u.Price);
+//		//Console.WriteLine(max);
+//	}
+//}
+
+// GroupBy
+
+//public class User
+//{
+//    public string Name { get; set; }
+//    public int Age { get; set; }
+//}
+
+//class Program
+//{
+//	static void Main()
+//	{
+//		//var nums = new List<int> { 1, 2, 3, 4, 5, 6 };
+//		//var groups = nums.GroupBy(x => x % 2);
+//		//Console.WriteLine(groups);
+		
+//		//task1
+//		//var nums = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8 };
+		
+//		//var groups = nums
+//		//			.GroupBy(x => x % 2 == 0);
+					
+//		//foreach (var group in groups)
+//		//{
+//		//    if (group.Key)
+//		//        Console.WriteLine("Even:");
+//		//    else
+//		//        Console.WriteLine("Odd:");
+		
+//		//    foreach (var number in group)
+//		//        Console.WriteLine(number);
+		
+//		//    Console.WriteLine();
+//		//	}	
+//		//}
+		
+//		//task2
+//		//var users = new List<User>
+//		//{
+//		//    new User { Name = "Ivan", Age = 25 },
+//		//    new User { Name = "Anna", Age = 20 },
+//		//    new User { Name = "Petro", Age = 25 },
+//		//    new User { Name = "Oleg", Age = 20 }
+//		//};
+		
+//		//var groups = users.GroupBy(u => u.Age);
+		
+//		//foreach (var group in groups)
+//		//{
+//		//    Console.WriteLine($"Age {group.Key}:");
+		
+//		//    foreach (var user in group)
+//		//    {
+//		//        Console.WriteLine(user.Name);
+//		//    }
+		
+//		//    Console.WriteLine();
+//		//}
 //	}
 //}
